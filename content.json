@@ -1,0 +1,19 @@
+{
+  "name": "Chop Shop",
+  "tagline": "Your neighborhood favorite.",
+  "about": "Welcome to Chop Shop. We're proud to serve Saint Louis.",
+  "services": [],
+  "phone": "",
+  "address": "4139 Manchester Avenue, Saint Louis, MO, 63110",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63110",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#ece77b",
+    "accent": "#ad1755"
+  },
+  "recommended_domain": "chopshopsaintlouis.us",
+  "template": "bold"
+}
